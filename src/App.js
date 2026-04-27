@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import './App.css';
 
+// Mock users for the prototype
 const users = [
   { id: 1, name: 'Roommate A' },
   { id: 2, name: 'Roommate B' },
